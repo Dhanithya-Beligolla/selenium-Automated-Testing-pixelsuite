@@ -1,0 +1,107 @@
+{
+  "total": 10,
+  "passed": 10,
+  "failed": 0,
+  "results": [
+    {
+      "test_id": "SEL_001",
+      "name": "Launch Pixelssuite home page",
+      "status": "PASS",
+      "duration_sec": 1.89,
+      "message": "Home page loaded: https://www.pixelssuite.com/",
+      "screenshot": "screenshots/SEL_001_pass.png",
+      "started_at": "2026-05-01T12:33:58",
+      "finished_at": "2026-05-01T12:34:00"
+    },
+    {
+      "test_id": "SEL_002",
+      "name": "Verify main tool cards/sections visible",
+      "status": "PASS",
+      "duration_sec": 0.91,
+      "message": "Visible tool groups: Rotate, Flip, Meme, Color Picker, Image \u2192 Text",
+      "screenshot": "screenshots/SEL_002_pass.png",
+      "started_at": "2026-05-01T12:34:00",
+      "finished_at": "2026-05-01T12:34:01"
+    },
+    {
+      "test_id": "SEL_003",
+      "name": "Open Image to Text tool",
+      "status": "PASS",
+      "duration_sec": 2.05,
+      "message": "Opened Image to Text and found upload-related UI.",
+      "screenshot": "screenshots/SEL_003_pass.png",
+      "started_at": "2026-05-01T12:34:01",
+      "finished_at": "2026-05-01T12:34:03"
+    },
+    {
+      "test_id": "SEL_004",
+      "name": "Open Rotate Image tool",
+      "status": "PASS",
+      "duration_sec": 2.02,
+      "message": "Opened Rotate Image and found upload-related UI.",
+      "screenshot": "screenshots/SEL_004_pass.png",
+      "started_at": "2026-05-01T12:34:03",
+      "finished_at": "2026-05-01T12:34:05"
+    },
+    {
+      "test_id": "SEL_005",
+      "name": "Verify navigation between tools does not break state",
+      "status": "PASS",
+      "duration_sec": 6.06,
+      "message": "Navigation between tools remained stable.",
+      "screenshot": "screenshots/SEL_005_pass.png",
+      "started_at": "2026-05-01T12:34:05",
+      "finished_at": "2026-05-01T12:34:11"
+    },
+    {
+      "test_id": "SEL_006",
+      "name": "Upload valid image to Image to Text",
+      "status": "PASS",
+      "duration_sec": 3.24,
+      "message": "Uploaded valid image to Image to Text. Media count before/after: 0/1",
+      "screenshot": "screenshots/SEL_006_pass.png",
+      "started_at": "2026-05-01T12:34:11",
+      "finished_at": "2026-05-01T12:34:15"
+    },
+    {
+      "test_id": "SEL_007",
+      "name": "Verify OCR result/output section is shown",
+      "status": "PASS",
+      "duration_sec": 7.58,
+      "message": "OCR result section appeared in <textarea> with sample text: HELLOPIYELSSUITE\nCORSAMPLE 123",
+      "screenshot": "screenshots/SEL_007_pass.png",
+      "started_at": "2026-05-01T12:34:15",
+      "finished_at": "2026-05-01T12:34:22"
+    },
+    {
+      "test_id": "SEL_008",
+      "name": "Upload valid image to Rotate Image",
+      "status": "PASS",
+      "duration_sec": 2.97,
+      "message": "Uploaded valid image to Rotate Image. Preview detected: canvas 426x150",
+      "screenshot": "screenshots/SEL_008_pass.png",
+      "started_at": "2026-05-01T12:34:22",
+      "finished_at": "2026-05-01T12:34:25"
+    },
+    {
+      "test_id": "SEL_009",
+      "name": "Apply rotate action successfully",
+      "status": "PASS",
+      "duration_sec": 4.04,
+      "message": "Rotate action changed the preview/output state successfully.",
+      "screenshot": "screenshots/SEL_009_pass.png",
+      "started_at": "2026-05-01T12:34:25",
+      "finished_at": "2026-05-01T12:34:29"
+    },
+    {
+      "test_id": "SEL_010",
+      "name": "Trigger action without selecting a file",
+      "status": "PASS",
+      "duration_sec": 8.47,
+      "message": "Action without file did not navigate away and page remained stable.",
+      "screenshot": "screenshots/SEL_010_pass.png",
+      "started_at": "2026-05-01T12:34:29",
+      "finished_at": "2026-05-01T12:34:38"
+    }
+  ]
+}
